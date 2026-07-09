@@ -1,0 +1,12 @@
+# Uploaded banner images — keep only the directory guard
+/uploads/*
+!/uploads/index.html
+
+# Runtime/plugin-local state (not part of the plugin source)
+settings.json
+*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
